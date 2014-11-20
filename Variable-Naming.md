@@ -1,4 +1,4 @@
-# Variable Names
+# Variable Naming
 
 Foundation for Apps has many, many settings variables, so it's important that we write them the same way to keep things consistent.
 
