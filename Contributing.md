@@ -15,6 +15,15 @@ The Sass components are generic enough that they could be incorporated into anot
   - Integration with the Motion UI library, on both views, and these components:
     - Panels, modals, and notifications
 
+### [React](https://github.com/akiran/react-foundation-apps)
+
+**Status:** In development
+
+[Kiran Abburi](https://github.com/akiran) is working on a port for React.
+ - GitHub: <https://github.com/akiran/react-foundation-apps>
+ - Live demo: <http://foundation.webrafter.com/>
+ - Install with: `npm install react-foundation-apps`
+
 ### Ember.js
 
 **Status:** No volunteers yet! Talk to us on Twitter or via email.
