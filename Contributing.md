@@ -36,7 +36,7 @@ The Sass components are generic enough that they could be incorporated into anot
 
 **Status:** No volunteers yet! Talk to us on Twitter or via email.
 
-### Meteor
+### Meteor (Blaze)
 
 **Status:** No volunteers yet! Talk to us on Twitter or via email.
 
