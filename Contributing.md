@@ -36,6 +36,18 @@ The Sass components are generic enough that they could be incorporated into anot
 
 **Status:** No volunteers yet! Talk to us on Twitter or via email.
 
+### Meteor
+
+**Status:** No volunteers yet! Talk to us on Twitter or via email.
+
+### jQuery
+
+**Status:** No volunteers yet! Talk to us on Twitter or via email.
+
+### Vanilla JS
+
+**Status:** No volunteers yet! Talk to us on Twitter or via email.
+
 ### Others
 
 If you're interested in porting Foundation for Apps to another framework, let us know which and we can promote it here.
