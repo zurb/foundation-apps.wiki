@@ -5,3 +5,7 @@ We'll collect resources related to Foundation for Apps here, including scaffolds
 ### [.NET Framework](https://github.com/Dillie-O/z4a-dotnet-scaffold)
 
 Written by [Sean Patterson](https://github.com/Dillie-O).
+
+### [Durandal](https://github.com/DurandalForge/durandal-foundation-starterkit)
+
+Written by [Muhammad Safraz Razik](https://github.com/mrsafraz).
