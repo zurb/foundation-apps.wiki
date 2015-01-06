@@ -9,3 +9,7 @@ Written by [Sean Patterson](https://github.com/Dillie-O).
 ### [Durandal](https://github.com/DurandalForge/durandal-foundation-starterkit)
 
 Written by [Muhammad Safraz Razik](https://github.com/mrsafraz).
+
+### [Rails](https://github.com/rlafranchi/foundation-apps-rails)
+
+Written by [Richard LaFranchi](https://github.com/rlafranchi).
