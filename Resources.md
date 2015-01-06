@@ -13,3 +13,7 @@ Written by [Muhammad Safraz Razik](https://github.com/mrsafraz).
 ### [Rails](https://github.com/rlafranchi/foundation-apps-rails)
 
 Written by [Richard LaFranchi](https://github.com/rlafranchi).
+
+### [React](https://github.com/akiran/generator-react-foundation-apps)
+
+Written by [Kiran Abburi](https://github.com/akiran).
