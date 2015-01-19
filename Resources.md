@@ -17,3 +17,9 @@ Written by [Richard LaFranchi](https://github.com/rlafranchi).
 ### [React](https://github.com/akiran/generator-react-foundation-apps)
 
 Written by [Kiran Abburi](https://github.com/akiran).
+
+## Packages
+
+### [Meteor](https://atmospherejs.com/rainhaven/foundation-apps)
+
+Written by [Rain Haven](https://github.com/RainHaven). GitHub repo [here](https://github.com/RainHaven/meteor-foundation-apps/).
