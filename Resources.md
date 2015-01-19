@@ -3,6 +3,7 @@ We'll collect resources related to Foundation for Apps here, including scaffolds
 ## Scaffolds
 
 ### [.NET Framework](https://github.com/Dillie-O/z4a-dotnet-scaffold)
+### [.NET Scaffold with Authentication](https://github.com/Dillie-O/z4a-dotnet-scaffold-auth)
 
 Written by [Sean Patterson](https://github.com/Dillie-O).
 
